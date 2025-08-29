@@ -1,0 +1,6 @@
+.env
+node_modules
+index.js
+pnpm-lock.yaml
+test.js
+test2.js
