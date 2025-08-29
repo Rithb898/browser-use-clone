@@ -11,5 +11,5 @@ export const initBrowser = async () => {
         args: ["--disable-extensions", "--disable-file-system", "--disable-dev-shm-usage", "--no-sandbox"],
     });
     page = await browser.newPage();
-    await page.setViewportSize({ width: 1280, height: 720 });
+    await page.setViewportSize({ width: 1280, height: 1080 });
 };
